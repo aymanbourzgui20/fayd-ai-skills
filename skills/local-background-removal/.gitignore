@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+models/
+__pycache__/
+*.py[cod]
+outputs/
+work/
+.runtime-lock/
+.venv.build-*/
+.venv.stale-*/

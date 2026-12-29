@@ -1,0 +1,4 @@
+interface:
+  display_name: "本地智能抠图"
+  short_description: "本地离线批量抠图，支持快速与高质量双模型处理"
+  default_prompt: "使用 $local-background-removal 将图片背景移除并输出透明 PNG。"
